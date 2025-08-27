@@ -1,0 +1,45 @@
+.Container {
+    display: flex;
+    flex-direction: column;
+   
+    }
+    .Responsive-Header,.Footer {
+        flex: 1;
+        background-color: #211c1c;
+        color: aliceblue; 
+        text-align: center;
+        padding: 10px;
+        
+    }
+    
+    .Main-content,.Sidebar {
+        background-color: #c9b3b3;
+        padding: 0px;
+
+    }
+    @media (max-width:600px) {
+        .sub-container{
+            display: grid;
+            grid-template-columns: repeat(1, 1fr);
+            grid-gap: 30px;
+            padding: 20px;
+        }
+    }
+    @media (min-width:600px)and(max-width:900px) {
+        .sub-container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-gap: 100px;
+        padding: 20px;
+    }
+    }
+    @media (min-width:900px) {
+        .sub-container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-gap: 50px;
+        padding: 20px;
+    }
+    }
+
+ 
